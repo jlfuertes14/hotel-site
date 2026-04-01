@@ -1,0 +1,21 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chamen Resort logo">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b27c25"/>
+      <stop offset="100%" stop-color="#e7c46a"/>
+    </linearGradient>
+  </defs>
+
+  <g fill="none" stroke="url(#gold)">
+    <circle cx="256" cy="180" r="122" stroke-width="9"/>
+    <path d="M150 236 L204 190 L256 236 L308 190 L362 236" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M160 272 C178 292 200 292 218 272 C236 292 258 292 276 272 C294 292 316 292 334 272 C352 292 374 292 392 272" stroke-width="9" stroke-linecap="round"/>
+    <path d="M234 146 C236 124 252 108 274 108" stroke-width="8" stroke-linecap="round"/>
+    <path d="M258 102 L258 146" stroke-width="8" stroke-linecap="round"/>
+    <path d="M258 116 C248 120 242 126 238 136" stroke-width="6" stroke-linecap="round"/>
+    <path d="M258 122 C268 126 274 132 278 142" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <text x="256" y="392" text-anchor="middle" fill="url(#gold)" font-family="Manrope, Arial, sans-serif" font-size="74" letter-spacing="10">CHAMEN</text>
+  <text x="256" y="446" text-anchor="middle" fill="url(#gold)" font-family="Manrope, Arial, sans-serif" font-size="42" letter-spacing="11">RESORT</text>
+</svg>
